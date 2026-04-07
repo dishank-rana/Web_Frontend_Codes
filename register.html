@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <title>
+            Registration Form
+        </title>
+    </head>
+    <body>
+        <h2 align="center">Registration Form</h2>
+        <form onsubmit="return validateForm()">
+            <label>Name:</label>
+            <input type="text" id="name">
+            <div class="error" id="nameError"></div>
+
+            <label>Email:</label>
+            <input type="text" id="email">
+            <div class="error" id="emailError"></div>
+
+            <label>Password:</label>
+            <input type="password" id="password">
+            <div class="error" id="passwordError"></div>
+
+            <br>
+            <input type="Submit" value="Register">
+            
+        </form>
+    </body>
+</html>
