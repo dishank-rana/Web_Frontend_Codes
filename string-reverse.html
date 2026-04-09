@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>String Reverser</title>
+    
+</head>
+<body>
+
+    <h2>String Reverser</h2>
+    <input type="text" id="userInput" placeholder="Enter text here...">
+    <button onclick="handleReverse()">Reverse It</button>
+    <br>
+    <label id="result"></label>
+
+    <!-- CODE BY DIXON -->
+
+    <script>
+        function handleReverse() {
+            const inputVal = document.getElementById('userInput').value;
+            
+            // The logic: split into array -> reverse -> join back to string
+            const reversed = inputVal.split('').reverse().join('');
+            
+            // document.getElementById('result').innerText = "Reversed: " + reversed;
+            document.getElementById('result').innerText = "Reversed: " + reversed;
+        }
+    </script>
+
+</body>
+</html>
