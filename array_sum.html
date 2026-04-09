@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <title>
+            Sum Of Array
+        </title>
+    </head>
+    <body>
+        <h2>
+            Sum Of Array Elements
+        </h2>
+        <p>[10,20,30,40,50]</p>
+        <p id="result"></p>
+        <button onclick="array()">sum</button>
+        <script>
+          // CODE BY DIXON
+            function array()
+            {
+                let arr=[10,20,30,40,50];
+
+                let sum=0;
+                for(let i=0;i<arr.length;i++)
+            {
+                sum+=arr[i];
+            }
+            document.getElementById("result").innerHTML="Total Sum: "+sum;
+            }
+        </script>
+    </body>
+</html>
